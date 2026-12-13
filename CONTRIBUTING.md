@@ -17,7 +17,7 @@ everything written in this repo is lowercase: commit messages, pr titles and bod
 ## what the readme shows
 
 - only public repos, and only ones meant to be featured. private repos are never named or linked.
-- featured and linked: `xtweaks`, `kicktweaks`. `xembed`, `xsave` and `twOpenOriginalImage` are left out on purpose: xtweaks bundles them and links each one.
+- featured and linked: `xtweaks`, `kicktweaks`. `xembed`, `xsave` and `twOpenOriginalImage` are left out on purpose: xtweaks bundles them and links each one. `xshadow` is left out on purpose too (decided 2026-12-13): it stays public but isn't promoted.
 - `homelab` is mentioned as plain text only: not linked, not pinned. it stays public but isn't promoted.
 - keep it short: one line on who i am, then a "currently" list. no badges, stats widgets or generated content.
 - no license file: the repo holds no code.
